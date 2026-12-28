@@ -172,9 +172,12 @@ extension AppTests {
 
     @Test func aReplacementCanBeCalledOff() async throws {
         let room = try await Room(showsPages: true)
-        room.picks = try await room.prepare()
-        let form: ReplacePDF = try await room.form("replace-pdf")
-        // While it is still looking.
+        let new = try await room.prepare()
+        room.work.open(Room.xu)
+        let part = try #require(room.paper(Room.xu)?.parts.first)
+        // Nothing is waited for up to the key, so it is still looking.
+        let form = ReplacePDF(part, of: Room.xu, with: new, in: room.work)
+        room.shell.show(form, in: room.work)
         room.press(Room.escape)
         #expect(room.shell.form == nil)
         try await Task.sleep(for: .milliseconds(200))
