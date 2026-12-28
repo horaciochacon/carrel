@@ -1,0 +1,43 @@
+{
+ "csl": {
+  "type": "report",
+  "DOI": "10.1000/org",
+  "title": "Straße &amp; ø report 100% #1 a_b $x \\y.",
+  "author": [
+   {
+    "literal": "United Nations UNFPA"
+   }
+  ],
+  "publisher": "Geneva, CH: Health Press & Co",
+  "publisher-location": "CH",
+  "collection-title": " Series_1 ",
+  "issued": {
+   "date-parts": [
+    [
+     null
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2001,
+     2
+    ]
+   ]
+  }
+ },
+ "expected": {
+  "type": "report",
+  "key": "unfpa2001strasse",
+  "fields": {
+   "author": "{United Nations UNFPA}",
+   "title": "{Straße \\& ø report 100\\% \\#1 a\\_b \\$x \\textbackslash{}y}",
+   "date": "2001-02",
+   "series": "{Series\\_1}",
+   "institution": "{Health Press \\& Co}",
+   "location": "Geneva, CH",
+   "doi": "10.1000/org"
+  }
+ }
+}

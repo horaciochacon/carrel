@@ -1,0 +1,77 @@
+{
+ "csl": {
+  "type": "article",
+  "author": [
+   {
+    "family": "Tiecke",
+    "given": "Tobias G."
+   },
+   {
+    "family": "Liu",
+    "given": "Xianming"
+   },
+   {
+    "family": "Zhang",
+    "given": "Amy"
+   },
+   {
+    "family": "Gros",
+    "given": "Andreas"
+   },
+   {
+    "family": "Li",
+    "given": "Nan"
+   },
+   {
+    "family": "Yetman",
+    "given": "Gregory"
+   },
+   {
+    "family": "Kilic",
+    "given": "Talip"
+   },
+   {
+    "family": "Murray",
+    "given": "Siobhan"
+   },
+   {
+    "family": "Blankespoor",
+    "given": "Brian"
+   },
+   {
+    "family": "Prydz",
+    "given": "Espen B."
+   },
+   {
+    "family": "Dang",
+    "given": "Hai-Anh H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "DOI": "10.48550/ARXIV.1712.05839",
+  "publisher": "arXiv",
+  "title": "Mapping the world population one building at a time",
+  "URL": "https://arxiv.org/abs/1712.05839",
+  "version": "1"
+ },
+ "expected": {
+  "type": "online",
+  "key": "tiecke2017mapping",
+  "fields": {
+   "author": "Tiecke, Tobias G. and Liu, Xianming and Zhang, Amy and Gros, Andreas and Li, Nan and Yetman, Gregory and Kilic, Talip and Murray, Siobhan and Blankespoor, Brian and Prydz, Espen B. and Dang, Hai-Anh H.",
+   "title": "{Mapping the world population one building at a time}",
+   "date": "2017",
+   "version": "1",
+   "doi": "10.48550/arxiv.1712.05839",
+   "eprinttype": "arxiv",
+   "eprint": "1712.05839",
+   "journaltitle": "arXiv"
+  }
+ }
+}

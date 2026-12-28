@@ -1,0 +1,74 @@
+{
+ "csl": {
+  "publisher": "Elsevier BV",
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.scitotenv.2024.176867",
+  "type": "journal-article",
+  "page": "176867",
+  "title": "Mapping high-resolution global gridded population distribution from 1870 to 2100",
+  "volume": "955",
+  "author": [
+   {
+    "given": "Haoming",
+    "family": "Zhuang"
+   },
+   {
+    "given": "Xiaoping",
+    "family": "Liu"
+   },
+   {
+    "given": "Bingjie",
+    "family": "Li"
+   },
+   {
+    "given": "Changjiang",
+    "family": "Wu"
+   },
+   {
+    "given": "Yuchao",
+    "family": "Yan"
+   },
+   {
+    "given": "Li",
+    "family": "Zeng"
+   },
+   {
+    "given": "Chunyan",
+    "family": "Zheng"
+   }
+  ],
+  "container-title": "Science of The Total Environment",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "URL": "http://dx.doi.org/10.1016/j.scitotenv.2024.176867",
+  "container-title-short": "Science of The Total Environment",
+  "article-number": "176867"
+ },
+ "expected": {
+  "type": "article",
+  "key": "zhuang2024mapping",
+  "fields": {
+   "author": "Zhuang, Haoming and Liu, Xiaoping and Li, Bingjie and Wu, Changjiang and Yan, Yuchao and Zeng, Li and Zheng, Chunyan",
+   "title": "{Mapping high-resolution global gridded population distribution from 1870 to 2100}",
+   "date": "2024-12",
+   "journaltitle": "Science of The Total Environment",
+   "volume": "955",
+   "pages": "176867",
+   "publisher": "{Elsevier BV}",
+   "doi": "10.1016/j.scitotenv.2024.176867"
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "csl": {
+  "type": "dataset",
+  "author": [
+   {
+    "family": "Pesaresi",
+    "given": "Martino"
+   },
+   {
+    "family": "Politis",
+    "given": "Panagiotis"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.2905/JRC.939FACR",
+  "publisher": "European Commission, Joint Research Centre",
+  "title": "GHS-BUILT-S R2023A - GHS built-up surface grid, derived from Sentinel2 composite and Landsat, multitemporal (1975-2030)",
+  "URL": "https://data.jrc.ec.europa.eu/dataset/9f06f36f-4b11-47ec-abb0-4f8b7b1d72ea",
+  "version": "9e82e4632bbc4c7a91d08b7aa062cfa4"
+ },
+ "expected": {
+  "type": "dataset",
+  "key": "pesaresi2023ghs",
+  "fields": {
+   "author": "Pesaresi, Martino and Politis, Panagiotis",
+   "title": "{GHS-BUILT-S R2023A - GHS built-up surface grid, derived from Sentinel2 composite and Landsat, multitemporal (1975-2030)}",
+   "date": "2023",
+   "version": "9e82e4632bbc4c7a91d08b7aa062cfa4",
+   "publisher": "{European Commission, Joint Research Centre}",
+   "doi": "10.2905/jrc.939facr"
+  }
+ }
+}

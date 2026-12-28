@@ -1,0 +1,4 @@
+#!/bin/sh
+# Reads what Git hands over, so that it does not stop on a closed pipe.
+cat > /dev/null
+exec "$(git rev-parse --show-toplevel)/tools/check" --quick

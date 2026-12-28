@@ -1,0 +1,6 @@
+#!/bin/sh
+# Once after cloning: has Git run the checks in .githooks in this repository.
+set -eu
+cd "$(dirname "$0")/.."
+git config --local core.hooksPath .githooks
+echo "Git now checks the formatting before each commit, and runs the quick tests before each push."

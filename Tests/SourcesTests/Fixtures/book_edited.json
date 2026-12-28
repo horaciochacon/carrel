@@ -1,0 +1,57 @@
+{
+ "csl": {
+  "publisher": "Oxford University Press",
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     8,
+     28
+    ]
+   ]
+  },
+  "DOI": "10.1093/acprof:oso/9780198703167.001.0001",
+  "type": "edited-book",
+  "title": "World Population and Human Capital in the Twenty-First Century",
+  "container-title": [],
+  "editor": [
+   {
+    "given": "Wolfgang",
+    "family": "Lutz"
+   },
+   {
+    "given": "William P.",
+    "family": "Butz"
+   },
+   {
+    "given": "Samir",
+    "family": "KC"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     8,
+     28
+    ]
+   ]
+  },
+  "ISBN": [
+   "9780198703167"
+  ],
+  "URL": "http://dx.doi.org/10.1093/acprof:oso/9780198703167.001.0001"
+ },
+ "expected": {
+  "type": "book",
+  "key": "lutz2014world",
+  "fields": {
+   "editor": "Lutz, Wolfgang and Butz, William P. and KC, Samir",
+   "title": "{World Population and Human Capital in the Twenty-First Century}",
+   "date": "2014-08-28",
+   "publisher": "{Oxford University Press}",
+   "isbn": "9780198703167",
+   "doi": "10.1093/acprof:oso/9780198703167.001.0001"
+  }
+ }
+}

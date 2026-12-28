@@ -1,0 +1,67 @@
+{
+ "csl": {
+  "publisher": "IOP Publishing",
+  "issue": "8",
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     8,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1088/1748-9326/11/8/084003",
+  "type": "journal-article",
+  "page": "084003",
+  "title": "Spatially explicit global population scenarios consistent with the Shared Socioeconomic Pathways",
+  "volume": "11",
+  "author": [
+   {
+    "given": "B",
+    "family": "Jones"
+   },
+   {
+    "given": "B C",
+    "family": "O’Neill"
+   }
+  ],
+  "published-online": {
+   "date-parts": [
+    [
+     2016,
+     7,
+     29
+    ]
+   ]
+  },
+  "container-title": "Environmental Research Letters",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     7,
+     29
+    ]
+   ]
+  },
+  "URL": "http://dx.doi.org/10.1088/1748-9326/11/8/084003",
+  "container-title-short": "Environ. Res. Lett."
+ },
+ "expected": {
+  "type": "article",
+  "key": "jones2016spatially",
+  "fields": {
+   "author": "Jones, B and O’Neill, B C",
+   "title": "{Spatially explicit global population scenarios consistent with the Shared Socioeconomic Pathways}",
+   "date": "2016-07-29",
+   "journaltitle": "Environmental Research Letters",
+   "shortjournal": "Environ Res Lett",
+   "volume": "11",
+   "number": "8",
+   "pages": "084003",
+   "publisher": "{IOP Publishing}",
+   "doi": "10.1088/1748-9326/11/8/084003"
+  }
+ }
+}

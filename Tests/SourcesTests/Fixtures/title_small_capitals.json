@@ -1,0 +1,65 @@
+{
+ "csl": {
+  "publisher": "Wiley",
+  "issue": "2",
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  },
+  "DOI": "10.1002/gdj3.70070",
+  "type": "journal-article",
+  "title": "MERRA2_CNN_HAQAST_PM25: Hourly Bias‐Corrected\n                    <scp>PM2</scp>\n                    .5 Datasets for Global Air Quality Assessment",
+  "volume": "13",
+  "author": [
+   {
+    "given": "Pawan",
+    "family": "Gupta"
+   },
+   {
+    "given": "Alqamah",
+    "family": "Sayeed"
+   }
+  ],
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     27
+    ]
+   ]
+  },
+  "container-title": "Geoscience Data Journal",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     27
+    ]
+   ]
+  },
+  "URL": "http://dx.doi.org/10.1002/gdj3.70070",
+  "container-title-short": "Geoscience Data Journal",
+  "article-number": "e70070"
+ },
+ "expected": {
+  "type": "article",
+  "key": "gupta2026merra2",
+  "fields": {
+   "author": "Gupta, Pawan and Sayeed, Alqamah",
+   "title": "{MERRA2\\_CNN\\_HAQAST\\_PM25: Hourly Bias-Corrected PM2.5 Datasets for Global Air Quality Assessment}",
+   "date": "2026-03-27",
+   "journaltitle": "Geoscience Data Journal",
+   "volume": "13",
+   "number": "2",
+   "pages": "e70070",
+   "publisher": "{Wiley}",
+   "doi": "10.1002/gdj3.70070"
+  }
+ }
+}

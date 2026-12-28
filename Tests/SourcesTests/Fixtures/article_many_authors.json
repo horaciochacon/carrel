@@ -1,0 +1,134 @@
+{
+ "csl": {
+  "publisher": "eLife Sciences Publications, Ltd",
+  "DOI": "10.7554/elife.08347",
+  "type": "journal-article",
+  "title": "The global distribution of the arbovirus vectors Aedes aegypti and Ae. albopictus",
+  "volume": "4",
+  "author": [
+   {
+    "given": "Moritz UG",
+    "family": "Kraemer"
+   },
+   {
+    "given": "Marianne E",
+    "family": "Sinka"
+   },
+   {
+    "given": "Kirsten A",
+    "family": "Duda"
+   },
+   {
+    "given": "Adrian QN",
+    "family": "Mylne"
+   },
+   {
+    "given": "Freya M",
+    "family": "Shearer"
+   },
+   {
+    "given": "Christopher M",
+    "family": "Barker"
+   },
+   {
+    "given": "Chester G",
+    "family": "Moore"
+   },
+   {
+    "given": "Roberta G",
+    "family": "Carvalho"
+   },
+   {
+    "given": "Giovanini E",
+    "family": "Coelho"
+   },
+   {
+    "given": "Wim",
+    "family": "Van Bortel"
+   },
+   {
+    "given": "Guy",
+    "family": "Hendrickx"
+   },
+   {
+    "given": "Francis",
+    "family": "Schaffner"
+   },
+   {
+    "given": "Iqbal RF",
+    "family": "Elyazar"
+   },
+   {
+    "given": "Hwa-Jen",
+    "family": "Teng"
+   },
+   {
+    "given": "Oliver J",
+    "family": "Brady"
+   },
+   {
+    "given": "Jane P",
+    "family": "Messina"
+   },
+   {
+    "given": "David M",
+    "family": "Pigott"
+   },
+   {
+    "given": "Thomas W",
+    "family": "Scott"
+   },
+   {
+    "given": "David L",
+    "family": "Smith"
+   },
+   {
+    "given": "GR William",
+    "family": "Wint"
+   },
+   {
+    "given": "Nick",
+    "family": "Golding"
+   },
+   {
+    "given": "Simon I",
+    "family": "Hay"
+   }
+  ],
+  "published-online": {
+   "date-parts": [
+    [
+     2015,
+     6,
+     30
+    ]
+   ]
+  },
+  "container-title": "eLife",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     6,
+     30
+    ]
+   ]
+  },
+  "URL": "http://dx.doi.org/10.7554/eLife.08347",
+  "article-number": "e08347"
+ },
+ "expected": {
+  "type": "article",
+  "key": "kraemer2015global",
+  "fields": {
+   "author": "Kraemer, Moritz UG and Sinka, Marianne E and Duda, Kirsten A and Mylne, Adrian QN and Shearer, Freya M and Barker, Christopher M and Moore, Chester G and Carvalho, Roberta G and Coelho, Giovanini E and Van Bortel, Wim and Hendrickx, Guy and Schaffner, Francis and Elyazar, Iqbal RF and Teng, Hwa-Jen and Brady, Oliver J and Messina, Jane P and Pigott, David M and Scott, Thomas W and Smith, David L and Wint, GR William and Golding, Nick and Hay, Simon I",
+   "title": "{The global distribution of the arbovirus vectors Aedes aegypti and Ae. albopictus}",
+   "date": "2015-06-30",
+   "journaltitle": "eLife",
+   "volume": "4",
+   "pages": "e08347",
+   "publisher": "{eLife Sciences Publications, Ltd}",
+   "doi": "10.7554/elife.08347"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+#!/bin/sh
+# Formats every Swift file with the formatter that comes with Swift. With --check it changes
+# nothing and names what is not as it should be. Files can be named after it.
+set -eu
+cd "$(dirname "$0")/.."
+export DEVELOPER_DIR="${DEVELOPER_DIR:-/Applications/Xcode.app/Contents/Developer}"
+if [ "${1:-}" = --check ]; then
+    shift
+    set -- lint --strict --parallel "$@"
+else
+    set -- format --in-place --parallel "$@"
+fi
+case " $* " in
+    *.swift*) exec xcrun swift format "$@" ;;
+    *) exec xcrun swift format "$@" --recursive Package.swift Sources Tests ;;
+esac

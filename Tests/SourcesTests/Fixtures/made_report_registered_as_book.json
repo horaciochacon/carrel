@@ -1,0 +1,27 @@
+{
+ "csl": {
+  "type": "book",
+  "DOI": "10.2760/1",
+  "title": "Atlas of the Human Planet",
+  "publisher": "OP",
+  "publisher-place": "Luxembourg",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  }
+ },
+ "expected": {
+  "type": "report",
+  "key": "anon2020atlas",
+  "fields": {
+   "title": "{Atlas of the Human Planet}",
+   "date": "2020",
+   "institution": "{OP}",
+   "location": "Luxembourg",
+   "doi": "10.2760/1"
+  }
+ }
+}

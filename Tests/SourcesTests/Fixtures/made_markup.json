@@ -1,0 +1,34 @@
+{
+ "csl": {
+  "type": "journal-article",
+  "DOI": "10.1000/markup",
+  "title": "  <jats:italic>Aedes</jats:italic> <i> spread </i> and CO <sub> 2 </sub> at 2 .5 µm‐wide <scp>x</scp> m<sup>2</sup> <b>bold</b> &lt;i&gt;z&lt;/i&gt; &alpha;&ndash;&eacute; &#x41;&#150; &ampx R&D ..",
+  "author": [
+   {
+    "family": "Łukasz-Đordø",
+    "given": "J."
+   }
+  ],
+  "article-number": "e1",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     5
+    ]
+   ]
+  }
+ },
+ "expected": {
+  "type": "article",
+  "key": "ukaszordo2022aedes",
+  "fields": {
+   "author": "Łukasz-Đordø, J.",
+   "title": "{Aedes \\emph{spread} and CO\\textsubscript{2} at 2.5 µm-wide x m\\textsuperscript{2} bold \\emph{z} α–é A– \\&x R\\&D ..}",
+   "date": "2022-01-05",
+   "pages": "e1",
+   "doi": "10.1000/markup"
+  }
+ }
+}

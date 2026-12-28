@@ -1,0 +1,15 @@
+{
+ "csl": {
+  "type": "standard",
+  "DOI": "10.1000/std",
+  "title": "気候"
+ },
+ "expected": {
+  "type": "misc",
+  "key": "anonnduntitled",
+  "fields": {
+   "title": "{気候}",
+   "doi": "10.1000/std"
+  }
+ }
+}

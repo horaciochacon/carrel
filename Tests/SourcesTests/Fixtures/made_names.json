@@ -1,0 +1,62 @@
+{
+ "csl": {
+  "type": "journal-article",
+  "DOI": "10.1000/Names",
+  "title": "The effect of the of",
+  "author": [
+   {
+    "family": " Berg ",
+    "given": "Anna",
+    "non-dropping-particle": "van der",
+    "suffix": "Jr."
+   },
+   {
+    "family": "Plato"
+   },
+   {
+    "name": "World Health Organization.,"
+   },
+   {
+    "literal": ""
+   }
+  ],
+  "editor": [
+   {
+    "literal": "The WHO Study Group"
+   }
+  ],
+  "container-title": [
+   "A &amp; B\n  Journal",
+   "x"
+  ],
+  "container-title-short": "A. &amp; B. J.",
+  "page": "12–19",
+  "volume": 4,
+  "issue": "2-3",
+  "published-print": {
+   "date-parts": [
+    [
+     "2019",
+     3,
+     7
+    ]
+   ]
+  }
+ },
+ "expected": {
+  "type": "article",
+  "key": "berg2019effect",
+  "fields": {
+   "author": "van der Berg, Jr., Anna and {Plato} and {World Health Organization.}",
+   "editor": "{The WHO Study Group}",
+   "title": "{The effect of the of}",
+   "date": "2019-03-07",
+   "journaltitle": "A \\& B Journal",
+   "shortjournal": "A \\&amp; B J",
+   "volume": "4",
+   "number": "2-3",
+   "pages": "12--19",
+   "doi": "10.1000/names"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+#!/bin/sh
+# Builds the app and checks its speed limits on a made-up library in a temporary folder.
+# Takes about ten minutes. Close other heavy work first, and run it again before calling a time a miss.
+set -eu
+cd "$(dirname "$0")/.."
+tools/build
+CARREL_APP="$PWD/build/Carrel.app/Contents/MacOS/Carrel" exec tools/test --filter '^SpeedTests\.'

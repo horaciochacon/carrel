@@ -1,0 +1,97 @@
+{
+ "csl": {
+  "type": "dataset",
+  "author": [
+   {
+    "family": "Zanaga",
+    "given": "Daniele"
+   },
+   {
+    "family": "Van De Kerchove",
+    "given": "Ruben"
+   },
+   {
+    "family": "Daems",
+    "given": "Dirk"
+   },
+   {
+    "family": "De Keersmaecker",
+    "given": "Wanda"
+   },
+   {
+    "family": "Brockmann",
+    "given": "Carsten"
+   },
+   {
+    "family": "Kirches",
+    "given": "Grit"
+   },
+   {
+    "family": "Wevers",
+    "given": "Jan"
+   },
+   {
+    "family": "Cartus",
+    "given": "Oliver"
+   },
+   {
+    "family": "Santoro",
+    "given": "Maurizio"
+   },
+   {
+    "family": "Fritz",
+    "given": "Steffen"
+   },
+   {
+    "family": "Lesiv",
+    "given": "Myroslava"
+   },
+   {
+    "family": "Herold",
+    "given": "Martin"
+   },
+   {
+    "family": "Tsendbazar",
+    "given": "Nandin-Erdene"
+   },
+   {
+    "family": "Xu",
+    "given": "Panpan"
+   },
+   {
+    "family": "Ramoino",
+    "given": "Fabrizio"
+   },
+   {
+    "family": "Arino",
+    "given": "Olivier"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     28
+    ]
+   ]
+  },
+  "DOI": "10.5281/ZENODO.7254221",
+  "publisher": "Zenodo",
+  "title": "ESA WorldCover 10 m 2021 v200",
+  "URL": "https://zenodo.org/record/7254221",
+  "version": "v200"
+ },
+ "expected": {
+  "type": "dataset",
+  "key": "zanaga2022esa",
+  "fields": {
+   "author": "Zanaga, Daniele and Van De Kerchove, Ruben and Daems, Dirk and De Keersmaecker, Wanda and Brockmann, Carsten and Kirches, Grit and Wevers, Jan and Cartus, Oliver and Santoro, Maurizio and Fritz, Steffen and Lesiv, Myroslava and Herold, Martin and Tsendbazar, Nandin-Erdene and Xu, Panpan and Ramoino, Fabrizio and Arino, Olivier",
+   "title": "{ESA WorldCover 10 m 2021 v200}",
+   "date": "2022",
+   "version": "v200",
+   "publisher": "{Zenodo}",
+   "doi": "10.5281/zenodo.7254221"
+  }
+ }
+}

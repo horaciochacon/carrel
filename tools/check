@@ -1,0 +1,42 @@
+#!/bin/sh
+# What has to be right before a change goes in: the formatting, a build without warnings and every
+# test. GitHub runs the same. --quick leaves out the tests that draw windows and pages.
+set -eu
+cd "$(dirname "$0")/.."
+export DEVELOPER_DIR="${DEVELOPER_DIR:-/Applications/Xcode.app/Contents/Developer}"
+logs=$(mktemp -d)
+trap 'rm -rf "$logs"' EXIT
+
+tools/format --check
+xcrun swift build --build-tests -Xswiftc -warnings-as-errors
+
+# Each part in a process of its own, as they share the one application object of theirs.
+part() {
+    name=$1
+    shift
+    if xcrun swift test --skip-build --ignore-lock -Xswiftc -warnings-as-errors "$@" > "$logs/$name" 2>&1; then
+        echo "✔ $name: $(grep -o '[0-9]* tests* in .* passed.*' "$logs/$name" | grep -v '^0 ' | tr '\n' ' ')"
+    else
+        echo "✘ $name"
+        grep -E '✘|error:|Fatal' "$logs/$name" || tail -30 "$logs/$name"
+        return 1
+    fi
+}
+
+part Library --filter '^LibraryTests\.'
+part Sources --filter '^SourcesTests\.'
+part Kit --filter '^KitTests\.'
+[ "${1:-}" = --quick ] && exit
+# These are about time, so nothing else runs beside them.
+part Reader --filter '^ReaderTests\.'
+if [ -n "${CI:-}" ]; then
+    part App --filter '^AppTests\.'
+else
+    # The app's tests take turns, so three parts at once are done sooner.
+    part "App 1" --filter 'AppTests/a[A-H]' & one=$!
+    part "App 2" --filter 'AppTests/a[I-Z]' & two=$!
+    part "App 3" --filter '^AppTests\.' --skip 'AppTests/a[A-Z]' & three=$!
+    failed=0
+    for each in $one $two $three; do wait "$each" || failed=1; done
+    exit $failed
+fi

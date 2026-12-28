@@ -1,0 +1,33 @@
+{
+ "csl": {
+  "type": "book",
+  "author": [
+   {
+    "literal": "European Commission. Joint Research Centre."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.2760/098587",
+  "publisher": "Publications Office",
+  "publisher-place": "LU",
+  "title": "GHSL data package 2023.",
+  "URL": "https://data.europa.eu/doi/10.2760/098587"
+ },
+ "expected": {
+  "type": "report",
+  "key": "european2023ghsl",
+  "fields": {
+   "author": "{European Commission. Joint Research Centre}",
+   "title": "{GHSL data package 2023}",
+   "date": "2023",
+   "institution": "{Publications Office}",
+   "doi": "10.2760/098587"
+  }
+ }
+}

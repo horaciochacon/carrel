@@ -1,0 +1,29 @@
+{
+ "csl": {
+  "type": "dataset",
+  "DOI": "10.1000/data",
+  "title": "Data",
+  "version": 2.5,
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     1
+    ]
+   ]
+  },
+  "publisher": "P"
+ },
+ "expected": {
+  "type": "dataset",
+  "key": "anon2021data",
+  "fields": {
+   "title": "{Data}",
+   "date": "2021",
+   "version": "2.5",
+   "publisher": "{P}",
+   "doi": "10.1000/data"
+  }
+ }
+}

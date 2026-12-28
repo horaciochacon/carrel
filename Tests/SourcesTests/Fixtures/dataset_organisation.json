@@ -1,0 +1,32 @@
+{
+ "csl": {
+  "type": "dataset",
+  "author": [
+   {
+    "family": "WorldPop"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "DOI": "10.5258/SOTON/WP00647",
+  "publisher": "University of Southampton",
+  "title": "Global 1km Population",
+  "URL": "https://www.worldpop.org/doi/10.5258/SOTON/WP00647"
+ },
+ "expected": {
+  "type": "dataset",
+  "key": "worldpop2018global",
+  "fields": {
+   "author": "{WorldPop}",
+   "title": "{Global 1km Population}",
+   "date": "2018",
+   "publisher": "{University of Southampton}",
+   "doi": "10.5258/soton/wp00647"
+  }
+ }
+}

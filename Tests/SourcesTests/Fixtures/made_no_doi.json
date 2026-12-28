@@ -1,0 +1,23 @@
+{
+ "csl": {
+  "type": "webpage",
+  "title": [],
+  "URL": "https://example.org/a_b?x=1%202",
+  "publisher": "Example",
+  "publisher-place": "Oslo",
+  "ISBN": [
+   "978-0"
+  ]
+ },
+ "expected": {
+  "type": "online",
+  "key": "anonnduntitled",
+  "fields": {
+   "title": "{}",
+   "publisher": "{Example}",
+   "location": "Oslo",
+   "isbn": "978-0",
+   "url": "https://example.org/a_b?x=1%202"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "csl": {
+  "type": "posted-content",
+  "DOI": "10.48550/ARXIV.2001.00001",
+  "title": "An on-line 3D map",
+  "publisher": "arXiv",
+  "container-title": "ignored",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  }
+ },
+ "expected": {
+  "type": "online",
+  "key": "anon2020line",
+  "fields": {
+   "title": "{An on-line 3D map}",
+   "date": "2020",
+   "booktitle": "{ignored}",
+   "doi": "10.48550/arxiv.2001.00001",
+   "eprinttype": "arxiv",
+   "eprint": "2001.00001",
+   "journaltitle": "arXiv"
+  }
+ }
+}
