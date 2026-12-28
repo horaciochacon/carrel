@@ -6,7 +6,8 @@ struct Names {
     /// As they are read aloud: "Chi Xu".
     private(set) var full: [String] = []
     /// As the user would type them: "Xu, Chi", or a corporate name in braces.
-    private(set) var listed: [String] = []
+    var listed: [String] { written.map(Self.listed) }
+    private var written: [String] = []
     /// The list ends in "and others".
     private(set) var hasOthers = false
 
@@ -30,7 +31,7 @@ struct Names {
                 let joined = name.joined(separator: " ")
                 families.append(TeX.plain(Self.family(of: joined)))
                 full.append(TeX.plain(Self.full(of: joined)))
-                listed.append(Self.listed(joined))
+                written.append(joined)
             }
             name = []
         }

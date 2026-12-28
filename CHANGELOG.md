@@ -13,3 +13,6 @@ What a user notices, the newest first. The format follows [Keep a Changelog](htt
 - **Open Through My Library** for papers that are not open.
 - Main text and appendices side by side, replacing a PDF without losing highlights, and export with highlights.
 - Settings and keys in `~/.config/carrel/config.toml`.
+
+### Changed
+- A library with many highlights is read much sooner when Carrel starts.
