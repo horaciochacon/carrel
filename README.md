@@ -1,5 +1,11 @@
 # Carrel
 
+[![CI](https://github.com/horaciochacon/carrel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/horaciochacon/carrel/actions/workflows/ci.yml)
+[![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](Package.swift)
+[![macOS 26 or later](https://img.shields.io/badge/macOS-26%2B-000000?logo=apple&logoColor=white)](#build-and-start)
+[![No third-party packages](https://img.shields.io/badge/dependencies-none-2ea44f)](Package.swift)
+[![Changes](https://img.shields.io/badge/changelog-Keep%20a%20Changelog-E05735)](CHANGELOG.md)
+
 A Mac app for reading papers. It shows a list of papers, the PDF, and the highlights and thoughts of the paper beside it. Everything can be done with the keyboard. Notes, highlights and references are plain files that outlive the app. PDFs are never changed.
 
 It needs macOS 26 on Apple silicon, and Xcode to build.
