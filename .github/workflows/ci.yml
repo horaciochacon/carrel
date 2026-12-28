@@ -30,7 +30,8 @@ jobs:
           restore-keys: build-${{ runner.os }}-${{ runner.arch }}-
       - name: Versions
         run: sw_vers && xcodebuild -version && xcrun swift --version
-      - name: Check
-        run: tools/check
+      # First, as it is quick and an older Swift can refuse what a newer one takes.
       - name: Release build
         run: tools/build
+      - name: Check
+        run: tools/check

@@ -15,16 +15,18 @@ import Library
     public init(_ features: [Feature]) {
         var problems: [String] = []
         func unique<Item>(_ items: [Item], _ kind: String, id: (Item) -> String, name: (Item) -> String) -> [Item] {
-            var first: [String: Item] = [:]
-            return items.filter { item in
+            var first: [String: Item] = [:], kept: [Item] = []
+            // A loop, as Swift 6.3 does not let a closure use `id` and `name` here.
+            for item in items {
                 if let other = first[id(item)] {
                     problems.append(
                         "Two \(kind) have the id \(id(item)): \"\(name(other))\" and \"\(name(item))\". Only the first is used.")
-                    return false
+                } else {
+                    first[id(item)] = item
+                    kept.append(item)
                 }
-                first[id(item)] = item
-                return true
             }
+            return kept
         }
         commands = unique(features.flatMap(\.commands), "commands", id: { $0.id }, name: { $0.title })
         panels = unique(features.flatMap(\.panels), "panel sections", id: { $0.id }, name: { $0.id })
