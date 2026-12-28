@@ -5,17 +5,23 @@ import Foundation
 public enum SearchText {
     /// - Returns: UTF-8, which is much quicker to look through than a String.
     public static func fold(_ text: String) -> [UInt8] {
-        var bytes = Array(text.utf8)
-        var isASCII = true
-        for place in bytes.indices {
-            let byte = bytes[place]
-            if byte >= 0x80 {
-                isASCII = false
-                break
+        var folded: [UInt8] = []
+        folded.reserveCapacity(text.utf8.count)
+        // Few letters need Unicode's rules, which take long. Those beside each other are taken
+        // together, as marks may have to change places.
+        var others = String.UnicodeScalarView()
+        for scalar in text.unicodeScalars {
+            if !scalar.isASCII, spelt[scalar] == nil {
+                others.append(scalar)
+                continue
             }
-            bytes[place] = fold(byte)
+            if !others.isEmpty {
+                folded += foldAny(String(others))
+                others = String.UnicodeScalarView()
+            }
+            if scalar.isASCII { folded.append(fold(UInt8(scalar.value))) } else if let spelt = spelt[scalar] { folded += spelt.utf8 }
         }
-        return isASCII ? bytes : foldAny(text)
+        return others.isEmpty ? folded : folded + foldAny(String(others))
     }
 
     /// The same for one ASCII character, for those who go through a text letter by letter.
@@ -38,7 +44,7 @@ public enum SearchText {
         }
     }
 
-    private static func foldAny(_ text: String) -> [UInt8] {
+    private static func foldAny(_ text: String) -> String.UTF8View {
         var plain = ""
         for scalar in text.lowercased().decomposedStringWithCompatibilityMapping.unicodeScalars {
             if scalar.isASCII {
@@ -49,7 +55,7 @@ public enum SearchText {
                 plain.unicodeScalars.append(scalar)
             }
         }
-        return Array(plain.utf8)
+        return plain.utf8
     }
 
     /// What Unicode does not take apart itself. The soft hyphen marks where a word may be split.

@@ -169,7 +169,8 @@ package enum PaperFiles {
     static func isOriginal(_ name: String) -> Bool { originalTypes.contains((name as NSString).pathExtension.lowercased()) }
 
     static func highlights(from data: Data) throws(Unusable) -> [Highlight] {
-        try decode(Highlights.self, from: data).highlights
+        if let highlights = HighlightsReader.highlights(from: data, version: version) { return highlights }
+        return try decode(Highlights.self, from: data).highlights
     }
 
     private static func decode<T: Decodable & Versioned>(_ type: T.Type, from data: Data) throws(Unusable) -> T {
@@ -195,30 +196,5 @@ package enum PaperFiles {
             throw Unusable(why: "It is damaged or not complete.")
         }
         throw newer
-    }
-}
-
-/// Dates as ISO 8601 text, with as many decimals as it takes to give back the very same `Date`.
-enum Timestamp {
-    static func text(_ date: Date) -> String {
-        let seconds = date.timeIntervalSinceReferenceDate
-        var whole = seconds.rounded(.down)
-        var billionths = Int(((seconds - whole) * 1e9).rounded())
-        if billionths == 1_000_000_000 { (whole, billionths) = (whole + 1, 0) }
-        let text = Date(timeIntervalSinceReferenceDate: whole).ISO8601Format()
-        guard billionths > 0 else { return text }
-        var decimals = String(billionths)
-        decimals = String(repeating: "0", count: 9 - decimals.count) + decimals
-        while decimals.last == "0" { decimals.removeLast() }
-        return "\(text.dropLast()).\(decimals)Z"
-    }
-
-    static func date(_ text: String) -> Date? {
-        guard let point = text.firstIndex(of: ".") else { return try? Date(text, strategy: .iso8601) }
-        let decimals = text[text.index(after: point)...].prefix { $0.isASCII && $0.isNumber }
-        guard let fraction = Double("0.\(decimals)"),
-            let whole = try? Date(text[..<point] + text[decimals.endIndex...], strategy: .iso8601)
-        else { return nil }
-        return Date(timeIntervalSinceReferenceDate: whole.timeIntervalSinceReferenceDate + fraction)
     }
 }

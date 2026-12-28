@@ -49,6 +49,8 @@ private func failure(_ text: String) -> BibError? {
     (##"CO$_2$ and \textit{Aedes} \{sic\} \_ \# \$"##, "CO_2 and Aedes {sic} _ # $"),
     ("``quoted''  over\r\n  two lines", "“quoted” over two lines"),
     ("95% left unescaped", "95% left unescaped"),
+    ("'Low-income' areas, 1-2", "'Low-income' areas, 1-2"),
+    (" a  b---c ''d ", "a b—c ”d"),
 ])
 func texBecomesPlainText(tex: String, plain: String) {
     #expect(Reference(type: "misc", key: "k", fields: ["title": tex]).title == plain)
