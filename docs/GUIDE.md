@@ -109,7 +109,7 @@ For papers that are not open, **Open Through My Library** in the Paper menu open
 
 `tools/speed` makes a library of 2,000 papers and 40,000 highlights in a temporary folder and runs the built app on it, without showing a window. It fails when a median passes its limit, or when a step was not timed as often as it should be. The times end when everything is drawn, just before the Mac puts it on the screen.
 
-The limits: 500 ms to launch, 150 ms to open a paper, 50 ms to switch tabs and for each letter in a search, 16 ms to highlight or scroll. Switching tabs is as quick as that with ten tabs open. With more, Carrel keeps the last ten PDFs in memory, among them the tabs on both sides of the one on show, which it reads ahead. Any other tab takes as long as opening its paper. With ten tabs the whole app took about 720 MB, and with sixty about 930 MB.
+The limits: 500 ms to launch, 150 ms to open a paper, 50 ms to switch tabs and for each letter in a search, 16 ms to highlight or scroll. Switching tabs is as quick as that with ten tabs open. With more, Carrel keeps the last ten PDFs in memory, among them the tabs on both sides of the one on show, which it reads ahead. Any other tab takes as long as opening its paper. With ten tabs the whole app took about 640 MB, and with sixty about 680 MB.
 
 To measure your own library:
 

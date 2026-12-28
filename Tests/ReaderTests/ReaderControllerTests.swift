@@ -10,6 +10,15 @@ import Testing
 @testable import Reader
 
 extension ReaderControllerTests {
+    /// Or PDFKit goes on looking for forms after the tab is closed, and holds all its pages until then.
+    @Test(.disabled(if: NSWorkspace.shared.isVoiceOverEnabled)) func pagesAreNotSearchedForForms() async throws {
+        let desk = try await Desk()
+        try #require(
+            desk.view.responds(to: Selector(("setDocumentAnalysisEnabled:")))
+                && desk.view.responds(to: Selector(("isDocumentAnalysisEnabled"))))
+        #expect(desk.view.value(forKey: "documentAnalysisEnabled") as? Bool == false)
+    }
+
     @Test func colourKeyMakesAHighlight() async throws {
         let desk = try await Desk()
         try desk.click("towns")

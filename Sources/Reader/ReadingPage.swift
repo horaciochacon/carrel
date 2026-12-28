@@ -42,7 +42,8 @@ final class ReadingPage: PDFPage {
         set { super.displaysAnnotations = newValue }
     }
 
-    /// Asked on other threads by the reader, for pages about to come, and by the Mac when it looks for forms.
+    /// Asked on other threads by the reader, for pages about to come, and by the Mac when it looks
+    /// for forms, as with VoiceOver.
     override var annotations: [PDFAnnotation] {
         readFirst()
         return Self.turn.withLock { super.annotations }

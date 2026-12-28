@@ -24,7 +24,7 @@ import UniformTypeIdentifiers
             withExtendedLifetime(document) {
                 if let context { sheet.draw(with: .mediaBox, to: context) }
             }
-            // Without the picture, as the Mac would look for words in it for seconds after the page is gone.
+            // Without the picture, as with VoiceOver the Mac would look for words in it for seconds after the page is gone.
             return page(with: nil)
         }
     }
@@ -42,6 +42,7 @@ import UniformTypeIdentifiers
         window.isReleasedWhenClosed = false
         let view = PDFView(frame: NSRect(x: 0, y: 0, width: 400, height: 400))
         view.displayMode = .singlePageContinuous
+        view.stopAnalysis()
         view.document = document
         window.contentView = view
         view.layoutSubtreeIfNeeded()

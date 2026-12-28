@@ -51,6 +51,7 @@ final class PageView: PDFView {
         acceptsDraggedFiles = false
         unregisterDraggedTypes()
         pageOverlayViewProvider = overlays
+        stopAnalysis()
         pageWidth = Self.usualWidth(of: document)
         self.document = document
         fit()
@@ -347,6 +348,17 @@ final class PageView: PDFView {
 extension PageView: NSMenuItemValidation {
     func validateMenuItem(_ item: NSMenuItem) -> Bool {
         item.action != #selector(copy(_:)) || actions?.copiesSelection() ?? false
+    }
+}
+
+extension PDFView {
+    /// PDFKit looks for forms, and for words in pictures, on every page that comes into sight. That keeps
+    /// a processor busy while the user reads, and holds a closed PDF with all its pages until it is done.
+    /// Only VoiceOver uses what it finds, to read scans aloud, so it goes on in PDFs opened with that. There
+    /// is no public switch. Without this one it would go on everywhere.
+    func stopAnalysis() {
+        guard !NSWorkspace.shared.isVoiceOverEnabled, responds(to: Selector(("setDocumentAnalysisEnabled:"))) else { return }
+        setValue(false, forKey: "documentAnalysisEnabled")
     }
 }
 

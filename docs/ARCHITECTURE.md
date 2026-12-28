@@ -61,4 +61,4 @@ A highlight is a good example:
 
 Tests make their own PDFs and use temporary folders. None reaches the internet, the user's library, Zotero, the settings or the clipboard.
 
-PDFKit has oddities that several tests stand guard over. After an update of macOS, run `PageAnnotationsTests` first.
+PDFKit has oddities that several tests stand guard over. After an update of macOS, run `PageAnnotationsTests` first, and `pagesAreNotSearchedForForms`: the switch for that is not documented, and should it go, Carrel would only take up more memory and time.

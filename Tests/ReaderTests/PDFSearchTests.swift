@@ -175,3 +175,36 @@ private func found(_ query: String, in text: String) -> [String] {
     #expect(document.isEncrypted)
     #expect(PageText(page: try #require(document.page(at: 0))).quote(0..<10) == "open words")
 }
+
+/// Another program may write into the file while it is open here.
+@Test func anOpenPDFStaysAsItWasRead() throws {
+    let folder = try TemporaryFolder()
+    let made = try SamplePDF.make(pages: 3) { "Page \($0 + 1) says this." }
+    let file = try folder.file(made)
+    let (document, data) = try readPDF(file)
+    let handle = try FileHandle(forWritingTo: file)
+    try handle.truncate(atOffset: 0)
+    try handle.write(contentsOf: Data("rubbish".utf8))
+    try handle.close()
+    #expect(data == made)
+    #expect(document.page(at: 2)?.string?.contains("Page 3 says this.") == true)
+}
+
+@Test func aSnapshotIsReadFromTheDiskAndLeavesNothingBehind() throws {
+    let folder = try TemporaryFolder(), places = try TemporaryFolder()
+    let made = try SamplePDF.make { _ in "words" }
+    let file = try folder.file(made)
+    #expect(snapshot(of: file, in: places.url) == made)
+    #expect(places.names.isEmpty)
+    let link = folder.file("link.pdf")
+    try FileManager.default.createSymbolicLink(at: link, withDestinationURL: file)
+    #expect(snapshot(of: link, in: places.url) == made)
+    #expect(chflags(file.path, UInt32(UF_IMMUTABLE)) == 0)
+    defer { chflags(file.path, 0) }
+    #expect(snapshot(of: file, in: places.url) == made)
+    #expect(places.names.isEmpty)
+    // Then the file is read as a whole instead.
+    #expect(snapshot(of: file, in: places.file("none")) == nil)
+    #expect(snapshot(of: folder.file("none.pdf"), in: places.url) == nil)
+    #expect(places.names.isEmpty)
+}

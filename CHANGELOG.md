@@ -16,3 +16,5 @@ What a user notices, the newest first. The format follows [Keep a Changelog](htt
 
 ### Changed
 - A library with many highlights is read much sooner when Carrel starts.
+- Open PDFs take up less memory, and closed ones give theirs back at once.
+- Reading keeps the processor less busy: without VoiceOver, pages are no longer searched for forms and for words in pictures.
