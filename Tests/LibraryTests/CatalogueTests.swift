@@ -64,6 +64,7 @@ private func paper(_ key: String, title: String = "", text: String? = nil, added
 @Test(arguments: [
     ("Søren Łukasz", "soren lukasz"), ("Weiß", "weiss"), ("e\u{301}tude", "etude"), ("ﬁnal", "final"),
     ("co\u{AD}operate", "cooperate"), ("O’Neill", "o'neill"), ("1990–2020", "1990-2020"), ("β Σ", "β σ"), ("気候", "気候"),
+    ("“ÉTÉ”—a\u{328}\u{301}ﬀ… 5 µm²!", "\"ete\"-aff... 5 μm2!"),
 ])
 func folding(_ text: String, _ plain: String) {
     #expect(String(decoding: SearchText.fold(text), as: UTF8.self) == plain)

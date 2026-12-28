@@ -32,11 +32,29 @@ enum TeX {
     ]
 
     static func plain(_ value: String) -> String {
+        if isPlain(value) { return value }
         var reader = Reader(characters: Array(value))
         return reader.text()
             .split(whereSeparator: \.isWhitespace)
             .joined(separator: " ")
             .precomposedStringWithCanonicalMapping
+    }
+
+    /// Whether it is ASCII without any TeX, and with one space at most between words. Many fields are,
+    /// and there is nothing to change in them.
+    private static func isPlain(_ value: String) -> Bool {
+        var before = UInt8(ascii: " ")
+        for byte in value.utf8 {
+            guard byte >= UInt8(ascii: " "), byte < 0x7F else { return false }
+            switch Unicode.Scalar(byte) {
+            case "\\", "{", "}", "$", "~": return false
+            // Two of them make one longer sign.
+            case " ", "-", "'", "`": if byte == before { return false }
+            default: break
+            }
+            before = byte
+        }
+        return before != UInt8(ascii: " ") || value.isEmpty
     }
 
     private struct Reader {

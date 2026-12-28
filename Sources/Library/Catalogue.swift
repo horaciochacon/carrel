@@ -180,7 +180,8 @@ import Observation
                 let some = papers[start..<min(start + 100, papers.count)]
                 group.addTask { some.map(Entry.init) }
             }
-            return await group.reduce(into: []) { $0 += $1 }
+            // In order already, `apply` has little left to sort, and it holds up the interface.
+            return await group.reduce(into: []) { $0 += $1 }.sorted { Paper.isNewer($0.paper, than: $1.paper) }
         }
     }
 }
